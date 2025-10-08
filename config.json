@@ -1,0 +1,23 @@
+{
+  "theme": "default",
+  "repeat": false,
+  "shuffle": false,
+  "display": {
+    "show_progress_bar": true,
+    "show_timestamp": true,
+    "show_line_counter": true,
+    "uppercase_lyrics": true,
+    "animation_speed": 0.01
+  },
+  "themes": {
+    "default": {
+      "description": "Classic music theme with notes and stars"
+    },
+    "fire": {
+      "description": "Energetic fire theme with flames and sparks"
+    },
+    "space": {
+      "description": "Cosmic space theme with stars and planets"
+    }
+  }
+}

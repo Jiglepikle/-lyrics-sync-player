@@ -1,0 +1,15 @@
+1
+00:00:12,500 --> 00:00:15,300
+First line of lyrics in SRT format
+
+2
+00:00:15,300 --> 00:00:18,000
+Second line of lyrics
+
+3
+00:00:18,000 --> 00:00:21,500
+This is subtitle format commonly used
+
+4
+00:00:21,500 --> 00:00:25,000
+Great for syncing with video or audio

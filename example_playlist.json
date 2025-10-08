@@ -1,0 +1,21 @@
+{
+  "name": "My Awesome Playlist",
+  "songs": [
+    {
+      "audio": "song1.mp3",
+      "lyrics": "song1_lyrics.txt",
+      "title": "Song 1"
+    },
+    {
+      "audio": "song2.mp3",
+      "lyrics": "song2.lrc",
+      "title": "Song 2"
+    },
+    {
+      "audio": "song3.mp3",
+      "lyrics": "song3.srt",
+      "title": "Song 3"
+    }
+  ],
+  "current_index": 0
+}

@@ -1,0 +1,6 @@
+[00:00.00] Example lyrics file
+[00:03.50] Add your own lyrics here
+[00:07.00] Format: [MM:SS.ms] Lyric text
+[00:11.20] Each line shows at the specified time
+[00:15.80] Sync timestamps with your song
+[00:20.00] Enjoy your synchronized lyrics!
